@@ -1,3 +1,15 @@
 .vscode/
 __pycache__/
 *.pyc
+ComfyUI/
+
+# Local files excluded from GitHub
+backups/
+previews/
+*.log
+icon_generation_job.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
